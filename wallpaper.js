@@ -1,6 +1,6 @@
 // wallpaper.js — Interactive Night City Portrait Live Wallpaper
 (function () {
-  const IMAGE_PATH = "39296.jpg"; // Apni photo ka exact naam yahan rakhein
+  const IMAGE_PATH = "photo.jpg"; // Updated for photo.jpg
 
   // Canvas setup
   let canvas = document.getElementById("wallpaper-canvas");
